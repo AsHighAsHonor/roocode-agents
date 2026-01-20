@@ -1,0 +1,4 @@
+rule:ios-clean-architecture
+rule:ios-mvvm
+rule:mobile-architecture
+rule:ios-advanced-patterns

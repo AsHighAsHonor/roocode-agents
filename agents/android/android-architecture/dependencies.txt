@@ -1,0 +1,3 @@
+rule:android-clean-architecture
+rule:android-hilt
+rule:mobile-architecture

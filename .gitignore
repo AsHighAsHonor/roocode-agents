@@ -1,0 +1,21 @@
+# System files
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# Editor directories
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Verification artifacts
+verification/test-*-app/
+verification/tmp/
+
+# Documentation artifacts (optional)
+docs/*
+
+# RooCode specific
+.roomodes

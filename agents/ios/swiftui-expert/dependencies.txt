@@ -1,0 +1,5 @@
+rule:swiftui-basics
+rule:swiftui-patterns
+rule:swiftui-performance
+rule:swiftui-animations
+rule:combine-swiftui

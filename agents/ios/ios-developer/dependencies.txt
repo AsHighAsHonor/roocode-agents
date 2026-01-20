@@ -1,0 +1,10 @@
+rule:swift-fundamentals
+rule:swiftui-basics
+rule:swiftui-patterns
+rule:swiftui-performance
+rule:swiftui-animations
+rule:ios-mvvm
+rule:ios-clean-architecture
+rule:combine-swiftui
+rule:ios-advanced-patterns
+skill:ios-project-setup

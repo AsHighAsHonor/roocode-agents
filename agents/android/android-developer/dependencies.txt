@@ -1,0 +1,6 @@
+rule:kotlin-fundamentals
+rule:kotlin-coroutines
+rule:jetpack-compose
+rule:android-clean-architecture
+rule:android-mvvm
+rule:android-advanced-patterns
